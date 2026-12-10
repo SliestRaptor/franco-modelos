@@ -1,0 +1,13 @@
+franco (GGUF builds)
+
+These files are modified versions of Google's Gemma 4 E4B and E2B instruction-tuned models,
+licensed under the Apache License, Version 2.0 (https://ai.google.dev/gemma/docs/gemma_4_license).
+
+Modifications:
+- Refusal directions removed with Heretic by llmfan46
+  (llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic and llmfan46/gemma-4-E2B-it-ultra-uncensored-heretic,
+  Apache 2.0).
+- Converted to GGUF and quantized to Q5_K_M with an importance matrix by the P.AI 3 author.
+- Each GGUF is split into raw byte parts (to fit GitHub's per-file limit); joining them gives the file back.
+
+Provided "AS IS", without warranties or conditions of any kind (see LICENSE).
