@@ -7,6 +7,8 @@ Modifications:
 - Refusal directions removed with Heretic by llmfan46
   (llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic and llmfan46/gemma-4-E2B-it-ultra-uncensored-heretic,
   Apache 2.0).
+- franco PC from v1.1.0: further fine-tuned with a LoRA (merged into the weights) for role-play and
+  adult fiction by the P.AI 3 author.
 - Converted to GGUF and quantized to Q5_K_M with an importance matrix by the P.AI 3 author.
 - Each GGUF is split into raw byte parts (to fit GitHub's per-file limit); joining them gives the file back.
 
